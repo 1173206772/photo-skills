@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vintage Fashion Plate Poster"
+  short_description: "Create aged editorial fashion-plate posters"
+  default_prompt: "Use $vintage-fashion-plate-poster to turn this model photo into a refined vintage fashion-plate poster."
