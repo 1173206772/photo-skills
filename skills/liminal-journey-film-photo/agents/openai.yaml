@@ -1,0 +1,4 @@
+interface:
+  display_name: "Liminal Journey Film Photo"
+  short_description: "Create wistful, soft-focus journey photographs"
+  default_prompt: "Use $liminal-journey-film-photo to transform this image into a quiet, cinematic journey photograph."
