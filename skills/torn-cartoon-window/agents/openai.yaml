@@ -1,0 +1,4 @@
+interface:
+  display_name: "Torn Cartoon Window"
+  short_description: "Reveal a playful cartoon world through a natural torn-paper gap"
+  default_prompt: "Use $torn-cartoon-window to tear a natural opening in this photo and reveal a coordinated cartoon world underneath."
