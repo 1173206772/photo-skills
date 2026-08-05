@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genshin-Inspired Photo"
+  short_description: "Nation-aware 3D anime photo and world conversion"
+  default_prompt: "Use $genshin-inspired-photo to transform this image into an original nation-specific 3D anime open world. Preserve source identity, function, composition and terrain; redesign incompatible modern clothing and equipment functionally, and use a readable landmark-route-elemental anchor chain for landscapes."
