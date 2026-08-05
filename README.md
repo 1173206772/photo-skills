@@ -22,6 +22,12 @@ Transforms supplied photographs or written scene concepts into quiet, wistful jo
 
 The skill preserves identity and scene geometry while using restrained gray-teal color, selective warm accents, natural optical softness, film grain, halation, and generous negative space. Explicit prompts such as “colder,” “dreamier,” “closer,” or “preserve the original framing” override its defaults.
 
+### Genshin-Inspired Photo
+
+Transforms supplied people, landscapes, architecture, food, vehicles, pets, and objects into original nation-aware elemental anime open-world imagery while preserving the source identity, pose, function, composition, terrain, or construction.
+
+The skill supports Mondstadt, Liyue, Inazuma, Sumeru, Fontaine, Natlan, and a cautious northern direction. It includes dimensional 3D anime character rendering, function-preserving clothing and equipment redesign, landscape anchor-strength controls, and a thumbnail recognition gate that prevents important world-building from disappearing at normal viewing size. No official artwork or private calibration images are bundled.
+
 ## Install
 
 Clone this repository:
@@ -37,6 +43,7 @@ mkdir -p ~/.codex/skills
 cp -R photo-skills/skills/torn-cartoon-window ~/.codex/skills/
 cp -R photo-skills/skills/vintage-fashion-plate-poster ~/.codex/skills/
 cp -R photo-skills/skills/liminal-journey-film-photo ~/.codex/skills/
+cp -R photo-skills/skills/genshin-inspired-photo ~/.codex/skills/
 ```
 
 Restart Codex if the skill does not appear immediately.
@@ -63,10 +70,27 @@ For a quiet journey-film treatment, attach a photograph and ask:
 Use $liminal-journey-film-photo to preserve this composition and make the atmosphere colder and more solitary.
 ```
 
+For an original nation-specific anime open-world conversion, attach a photograph and ask:
+
+```text
+Use $genshin-inspired-photo to preserve this composition and transform it into a readable Mondstadt-inspired 3D anime open world. If the landscape feels too restrained, use Strong anchor strength.
+```
+
 ## Repository structure
 
 ```text
 skills/
+├── genshin-inspired-photo/
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   └── references/
+│       ├── character-rendering.md
+│       ├── genshin-anchor-system.md
+│       ├── nation-atlas.md
+│       ├── prompt-recipes.md
+│       ├── subject-recipes.md
+│       └── visual-language.md
 ├── liminal-journey-film-photo/
 │   ├── SKILL.md
 │   ├── agents/
