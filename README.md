@@ -16,6 +16,12 @@ Transforms a supplied model, outfit, portrait, or fashion concept into a refined
 
 The skill preserves identity, pose, garment construction, silhouette, accessories, and styling while removing modern photographic backgrounds and commercial gloss.
 
+### Liminal Journey Film Photo
+
+Transforms supplied photographs or written scene concepts into quiet, wistful journey photography built around believable viewpoints: windows, mirrors, doorways, fog, distant figures, foreground occlusion, roads, trains, ferries, and open landscapes.
+
+The skill preserves identity and scene geometry while using restrained gray-teal color, selective warm accents, natural optical softness, film grain, halation, and generous negative space. Explicit prompts such as “colder,” “dreamier,” “closer,” or “preserve the original framing” override its defaults.
+
 ## Install
 
 Clone this repository:
@@ -30,6 +36,7 @@ Copy the skill into your personal Codex skills directory:
 mkdir -p ~/.codex/skills
 cp -R photo-skills/skills/torn-cartoon-window ~/.codex/skills/
 cp -R photo-skills/skills/vintage-fashion-plate-poster ~/.codex/skills/
+cp -R photo-skills/skills/liminal-journey-film-photo ~/.codex/skills/
 ```
 
 Restart Codex if the skill does not appear immediately.
@@ -50,10 +57,23 @@ For a vintage fashion plate, attach a model or outfit photograph and ask:
 Use $vintage-fashion-plate-poster to turn this model photo into a refined vintage fashion-plate poster.
 ```
 
+For a quiet journey-film treatment, attach a photograph and ask:
+
+```text
+Use $liminal-journey-film-photo to preserve this composition and make the atmosphere colder and more solitary.
+```
+
 ## Repository structure
 
 ```text
 skills/
+├── liminal-journey-film-photo/
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   └── references/
+│       ├── prompt-recipes.md
+│       └── style-language.md
 ├── torn-cartoon-window/
 │   ├── SKILL.md
 │   ├── agents/
