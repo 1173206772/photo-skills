@@ -2,6 +2,24 @@
 
 Reusable Codex skills for photographic and editorial image transformations.
 
+> This repository is the public source and installation entry point. GitHub-hosted
+> skills are not automatically listed in Codex's global Skills search. Install a
+> skill from its direct GitHub folder URL, or share/publish it from the Skills page
+> in your Codex/ChatGPT workspace.
+
+## Find and install a skill
+
+| Skill | Direct source | Paste into Codex |
+| --- | --- | --- |
+| Genshin-Inspired Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo` |
+| Liminal Journey Film Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo` |
+| Torn Cartoon Window | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window` |
+| Vintage Fashion Plate Poster | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster` |
+
+Search terms: Codex skills, Agent Skills, photo editing, image generation,
+Genshin-inspired anime photo, liminal film photography, torn-paper cartoon,
+vintage fashion poster.
+
 ## Included skills
 
 ### Torn Cartoon Window
@@ -29,6 +47,13 @@ Transforms supplied people, landscapes, architecture, food, vehicles, pets, and 
 The skill supports Mondstadt, Liyue, Inazuma, Sumeru, Fontaine, Natlan, and a cautious northern direction. It includes dimensional 3D anime character rendering, function-preserving clothing and equipment redesign, landscape anchor-strength controls, and a thumbnail recognition gate that prevents important world-building from disappearing at normal viewing size. No official artwork or private calibration images are bundled.
 
 ## Install
+
+### Install one skill directly
+
+Copy one of the Codex prompts from the table above. This is the recommended
+method when another user only needs one skill.
+
+### Install the full collection manually
 
 Clone this repository:
 
