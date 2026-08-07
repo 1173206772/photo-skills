@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verdant Wind Dream Photo"
+  short_description: "Create natural wind-dream photos with adjustable strength"
+  default_prompt: "Use $verdant-wind-dream-photo to add vivid directional wind while preserving this photo's natural colors and fixed structure."

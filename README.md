@@ -14,11 +14,12 @@ Reusable Codex skills for photographic and editorial image transformations.
 | Genshin-Inspired Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo` |
 | Liminal Journey Film Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo` |
 | Torn Cartoon Window | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window` |
+| Verdant Wind Dream Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/verdant-wind-dream-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/verdant-wind-dream-photo` |
 | Vintage Fashion Plate Poster | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster` |
 
 Search terms: Codex skills, Agent Skills, photo editing, image generation,
 Genshin-inspired anime photo, liminal film photography, torn-paper cartoon,
-vintage fashion poster.
+verdant wind photography, long-exposure foliage, vintage fashion poster.
 
 ## Included skills
 
@@ -46,6 +47,12 @@ Transforms supplied people, landscapes, architecture, food, vehicles, pets, and 
 
 The skill supports Mondstadt, Liyue, Inazuma, Sumeru, Fontaine, Natlan, and a cautious northern direction. It includes dimensional 3D anime character rendering, function-preserving clothing and equipment redesign, landscape anchor-strength controls, and a thumbnail recognition gate that prevents important world-building from disappearing at normal viewing size. No official artwork or private calibration images are bundled.
 
+### Verdant Wind Dream Photo
+
+Transforms trees, groves, grasslands, reeds, crops, and other plant-heavy scenes into dreamlike long-exposure wind photography while preserving the original place, composition, and rigid structure.
+
+The skill separates wind strength from color strength: users can request subtle, vivid, or strong directional motion without forcing fluorescent greens or extreme cobalt contrast. Its default palette remains source-aware and photographic, with depth-aware selective blur, soft slide-film diffusion, restrained halation, and fine grain.
+
 ## Install
 
 ### Install one skill directly
@@ -69,6 +76,7 @@ cp -R photo-skills/skills/torn-cartoon-window ~/.codex/skills/
 cp -R photo-skills/skills/vintage-fashion-plate-poster ~/.codex/skills/
 cp -R photo-skills/skills/liminal-journey-film-photo ~/.codex/skills/
 cp -R photo-skills/skills/genshin-inspired-photo ~/.codex/skills/
+cp -R photo-skills/skills/verdant-wind-dream-photo ~/.codex/skills/
 ```
 
 Restart Codex if the skill does not appear immediately.
@@ -101,6 +109,12 @@ For an original nation-specific anime open-world conversion, attach a photograph
 Use $genshin-inspired-photo to preserve this composition and transform it into a readable Mondstadt-inspired 3D anime open world. If the landscape feels too restrained, use Strong anchor strength.
 ```
 
+For natural but clearly visible wind motion, attach a plant-heavy photograph and ask:
+
+```text
+Use $verdant-wind-dream-photo with Strong wind strength while preserving the original composition and natural colors.
+```
+
 ## Repository structure
 
 ```text
@@ -129,6 +143,12 @@ skills/
 │   │   └── openai.yaml
 │   └── references/
 │       └── tear-system.md
+├── verdant-wind-dream-photo/
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   └── references/
+│       └── visual-system.md
 └── vintage-fashion-plate-poster/
     ├── SKILL.md
     ├── agents/
