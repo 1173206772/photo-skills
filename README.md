@@ -13,14 +13,29 @@ Reusable Codex skills for photographic and editorial image transformations.
 | --- | --- | --- |
 | Genshin-Inspired Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo` |
 | Liminal Journey Film Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo` |
+| Sketch Zeriol | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/sketch-zeriol) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/sketch-zeriol` |
 | Torn Cartoon Window | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window` |
 | Vintage Fashion Plate Poster | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster` |
 
 Search terms: Codex skills, Agent Skills, photo editing, image generation,
 Genshin-inspired anime photo, liminal film photography, torn-paper cartoon,
-vintage fashion poster.
+travel sketchbook, graphite watercolor, cinnabar journey line, vintage fashion
+poster.
 
 ## Included skills
+
+### Sketch Zeriol
+
+Transforms any supplied photograph into a fixed vertical travel-sketchbook
+poster language: warm flax-ivory paper, truthful graphite construction,
+restrained source-colored washes, natural erased transitions, one
+scene-following cinnabar journey line, and one quiet typewriter caption.
+
+People are redrawn completely, distinctive landscape colors remain visible but
+controlled, and every correction returns to the original photograph. The skill
+explicitly rejects torn paper, collage windows, hard frames, photo blocks, and
+post-processed vector lines. Once installed, attaching a photo without further
+instructions is treated as a request to generate this style.
 
 ### Torn Cartoon Window
 
@@ -69,6 +84,7 @@ cp -R photo-skills/skills/torn-cartoon-window ~/.codex/skills/
 cp -R photo-skills/skills/vintage-fashion-plate-poster ~/.codex/skills/
 cp -R photo-skills/skills/liminal-journey-film-photo ~/.codex/skills/
 cp -R photo-skills/skills/genshin-inspired-photo ~/.codex/skills/
+cp -R photo-skills/skills/sketch-zeriol ~/.codex/skills/
 ```
 
 Restart Codex if the skill does not appear immediately.
@@ -93,6 +109,13 @@ For a quiet journey-film treatment, attach a photograph and ask:
 
 ```text
 Use $liminal-journey-film-photo to preserve this composition and make the atmosphere colder and more solitary.
+```
+
+For the fixed Zeriol travel-sketchbook treatment, install the skill and simply
+attach a photograph, or ask explicitly:
+
+```text
+Use $sketch-zeriol to turn this photo into the signature Zeriol travel-sketchbook poster.
 ```
 
 For an original nation-specific anime open-world conversion, attach a photograph and ask:
@@ -123,6 +146,18 @@ skills/
 │   └── references/
 │       ├── prompt-recipes.md
 │       └── style-language.md
+├── sketch-zeriol/
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   ├── assets/
+│   │   └── style-anchors/
+│   │       ├── blue-salt-lake.png
+│   │       ├── danxia-road.png
+│   │       ├── dune-wind.png
+│   │       └── grassland-gully.png
+│   └── references/
+│       └── style-system.md
 ├── torn-cartoon-window/
 │   ├── SKILL.md
 │   ├── agents/
