@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sketch Zeriol"
+  short_description: "Turn photos into Zeriol travel-sketchbook posters"
+  default_prompt: "Use $sketch-zeriol to transform the attached photo into the signature Zeriol travel-sketchbook poster."
+
+policy:
+  allow_implicit_invocation: true
