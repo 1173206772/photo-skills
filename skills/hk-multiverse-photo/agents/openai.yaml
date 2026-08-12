@@ -1,0 +1,4 @@
+interface:
+  display_name: "HK Multiverse Photo"
+  short_description: "Turn city photos into bold multiverse collision key art"
+  default_prompt: "Use $hk-multiverse-photo to transform these Hong Kong photos into a coherent multi-universe still-image series."

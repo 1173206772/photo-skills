@@ -12,17 +12,24 @@ Reusable Codex skills for photographic and editorial image transformations.
 | Skill | Direct source | Paste into Codex |
 | --- | --- | --- |
 | Genshin-Inspired Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/genshin-inspired-photo` |
+| HK Multiverse Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/hk-multiverse-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/hk-multiverse-photo` |
 | Liminal Journey Film Photo | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/liminal-journey-film-photo` |
 | Sketch Zeriol | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/sketch-zeriol) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/sketch-zeriol` |
 | Torn Cartoon Window | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/torn-cartoon-window` |
 | Vintage Fashion Plate Poster | [Open skill folder](https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster) | `Install the skill from https://github.com/1173206772/photo-skills/tree/main/skills/vintage-fashion-plate-poster` |
 
 Search terms: Codex skills, Agent Skills, photo editing, image generation,
-Genshin-inspired anime photo, liminal film photography, torn-paper cartoon,
-travel sketchbook, graphite watercolor, cinnabar journey line, vintage fashion
-poster.
+Genshin-inspired anime photo, Hong Kong multiverse photo, cyberpunk city art,
+liminal film photography, torn-paper cartoon, travel sketchbook, graphite
+watercolor, cinnabar journey line, vintage fashion poster.
 
 ## Included skills
+
+### HK Multiverse Photo
+
+Transforms supplied Hong Kong, city, street, vehicle, skyline, or harbor photographs into bold multiverse-collision stills. It preserves the photographed geometry while combining a clear primary world, multiple incoming universes, flat 2D animation, dimensional 3D/cel rendering, and a real-photo anchor.
+
+The skill includes five original rendering systems, source-hook collision layouts for wheels, vehicles, trams, streets, and harbor reflections, deterministic `HK//VERSE` SVG annotations, and a portable raster-dimension validator. It does not bundle or copy official characters, logos, or film frames.
 
 ### Sketch Zeriol
 
@@ -84,6 +91,7 @@ cp -R photo-skills/skills/torn-cartoon-window ~/.codex/skills/
 cp -R photo-skills/skills/vintage-fashion-plate-poster ~/.codex/skills/
 cp -R photo-skills/skills/liminal-journey-film-photo ~/.codex/skills/
 cp -R photo-skills/skills/genshin-inspired-photo ~/.codex/skills/
+cp -R photo-skills/skills/hk-multiverse-photo ~/.codex/skills/
 cp -R photo-skills/skills/sketch-zeriol ~/.codex/skills/
 ```
 
@@ -124,6 +132,12 @@ For an original nation-specific anime open-world conversion, attach a photograph
 Use $genshin-inspired-photo to preserve this composition and transform it into a readable Mondstadt-inspired 3D anime open world. If the landscape feels too restrained, use Strong anchor strength.
 ```
 
+For a bold Hong Kong multiverse still-image series, attach one or more city photographs and ask:
+
+```text
+Use $hk-multiverse-photo to preserve these locations and create a coherent series with one strong primary universe, visibly different 2D and 3D incoming fields, and deterministic HK//VERSE annotations. Generate still images only.
+```
+
 ## Repository structure
 
 ```text
@@ -139,6 +153,17 @@ skills/
 │       ├── prompt-recipes.md
 │       ├── subject-recipes.md
 │       └── visual-language.md
+├── hk-multiverse-photo/
+│   ├── SKILL.md
+│   ├── agents/
+│   │   └── openai.yaml
+│   ├── references/
+│   │   ├── annotation-system.md
+│   │   ├── collision-layouts.md
+│   │   └── universe-atlas.md
+│   └── scripts/
+│       ├── make_annotation_svg.py
+│       └── validate_image.py
 ├── liminal-journey-film-photo/
 │   ├── SKILL.md
 │   ├── agents/
